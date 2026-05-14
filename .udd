@@ -5,5 +5,12 @@
   "dreamTalk": "Square2.png",
   "radicleId": "",
   "submodules": [],
-  "supermodules": []
+  "supermodules": [
+    {
+      "radicleId": "495a0c77-234a-4ff6-b962-c64415fb8f05",
+      "title": "Cylinder2",
+      "atCommit": "e2eb716d4ca4ff316769a0b83913d38039d2cd91",
+      "addedAt": 1778750573070
+    }
+  ]
 }
